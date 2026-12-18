@@ -116,7 +116,7 @@
     \textbf{\Huge \scshape Nikolai Madlener} \\ \vspace{1pt}
     % \small Bothmerstr. 19, 80634 Munich\\ 
     \href{https://www.linkedin.com/in/nikolai-madlener-163b14169/}{\faLinkedinSquare} $|$
-    \small +43 680 2216544 $|$ {{madlener@stanford.edu}} $|$ \href{https://madlener.io}{madlener.io} $|$
+    \small +43 680 2216544 $|$ \href{mailto:nikolai@madlener.io}{nikolai@madlener.io} $|$ \href{https://madlener.io}{madlener.io} $|$
     \href{https://github.com/NikolaiMadlener}{\faGithub}
     
 \end{center}
@@ -176,7 +176,17 @@
   \resumeSubHeadingListStart
 
   \resumeSubheading
-      {Stanford Mussallem Center for Biodesign}{September 2024 -- Present}
+      {Miora}{August 2025 -- Present}
+      {Co-founder \& CTO}{San Francisco, USA / Dornbirn, Austria}
+      \resumeItemListStart
+        \resumeItem{Built \href{https://getmiora.com}{Miora}, an AI health coach members text over iMessage, with a native iOS app (SwiftUI, HealthKit, Live Activities, widgets) and a TypeScript/Firebase backend}
+        \resumeItem{Designed the agent harness: an orchestrator with sub-agents and tools for wearable data, browser automation and purchases; shared prompt caching raised cache hits from 0\% to 82\%}
+        \resumeItem{Shipped multimodal features: nutrition from meal photos, image generation, progress photos, and analysis of health data and files in a code sandbox}
+        \resumeItem{Built evaluation pipelines with LLM judges and replayed conversations to compare models (GPT, Claude) before switching providers}
+      \resumeItemListEnd
+
+  \resumeSubheading
+      {Stanford Mussallem Center for Biodesign}{September 2024 -- July 2025}
       {Software Engineer (Full-Time)}{Stanford, USA / Remote}
       \resumeItemListStart
         \resumeItem{Full stack and iOS development for the \href{https://github.com/StanfordSpezi/Spezi}{StanfordSpezi} open-source framework using Typescript, Swift and FHIR} 
@@ -219,6 +229,20 @@
 
 
 %-----------PROJECTS-----------
+\section{Side Projects}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Ambient} $|$ \href{https://ambientartifacts.si}{ambientartifacts.si} $|$ \emph{Swift 6, SwiftUI, Foundation Models, Core ML, Speech}}{2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{A company brain for teams: records conversations, keeps the team's knowledge in a wiki and runs AI agents from it. In use at 5 teams and companies; in talks with a global measurement-technology company about a rollout in one of its divisions}
+        \resumeItem{Native iPhone and Mac apps from one SwiftUI codebase (iOS/macOS 26); transcription, speaker recognition and note writing run on the device, on Apple silicon}
+        \resumeItem{Meeting notes written with Apple's Foundation Models framework (\texttt{@Generable} structured output), on Private Cloud Compute for long meetings and on the device otherwise}
+        \resumeItem{Local speech pipeline: SpeechAnalyzer for the live transcript; Core ML models on the Neural Engine (Whisper large-v3 turbo via WhisperKit, Parakeet) for the final pass and speaker diarization; a benchmark harness comparing speech engines against hand-checked transcripts}
+        \resumeItem{System integration: Core Audio process taps for call audio on the Mac, Live Activities, WidgetKit, App Intents (Shortcuts, Action button), Core Spotlight, EventKit, Sign in with Apple}
+      \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------OLD PROJECTS-----------
 % \section{Projects}
     % \resumeSubHeadingListStart
     % \resumeProjectHeading
@@ -268,11 +292,11 @@
       \resumeItem{1$^{st}$ place in the 'City of Munich' 2023 \& 2024 challenge and 2$^{nd}$ place in the 'Sixt' 2022 challenge}
     \resumeItemListEnd
 
-    \resumeProjectHeading
-    {\textbf{MINGA Mentor} }{August 2022 -- February 2023}
-    \resumeItemListStart
-      \resumeItem{Mentor for incoming exchange students to guide them during their time in Munich and at TUM}
-    \resumeItemListEnd
+%     \resumeProjectHeading
+%     {\textbf{MINGA Mentor} }{August 2022 -- February 2023}
+%     \resumeItemListStart
+%       \resumeItem{Mentor for incoming exchange students to guide them during their time in Munich and at TUM}
+%     \resumeItemListEnd
 
     \resumeProjectHeading
       {\textbf{Ferienakademie 2022 -- ”Decentralized Decision Making"} }{September 2022}
@@ -290,7 +314,9 @@
     \small{\item{
      \textbf{Languages}{: German, English (C1), Chinese (HSK1)} \\
      \textbf{Programming Languages}{: Swift, TypeScript, Elixir} \\
-     \textbf{Frameworks \& Tools}{: SwiftUI, React, Phoenix, PostgreSQL, Firebase, Docker, Git} \\
+     \textbf{Apple Frameworks}{: SwiftUI, Foundation Models, Core ML, Speech, Core Audio, HealthKit, ResearchKit, ActivityKit, WidgetKit, App Intents} \\
+     \textbf{AI \& ML}{: LLM agents and tool use, evaluation with LLM judges, on-device inference, MCP} \\
+     \textbf{Frameworks \& Tools}{: React, Phoenix, PostgreSQL, Firebase, Docker, Git} \\
     %  \textbf{Tools}{: Git, Docker, Firebase, Xcode, VS Code, Bamboo, Testflight} \\
     %  \textbf{Interests}{: Running, Hiking, Skiing, Sailing, Software Engineering and Architecture, Machine Learning, iOS and UI}
     }}
