@@ -44,8 +44,8 @@
 \addtolength{\oddsidemargin}{-0.5in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.4in}
 
 \urlstyle{same}
 
@@ -177,20 +177,19 @@
 
   \resumeSubheading
       {Miora}{August 2025 -- Present}
-      {Co-founder \& CTO}{San Francisco, USA / Dornbirn, Austria}
+      {Co-founder \& CTO}{San Francisco, USA / Zurich, Switzerland}
       \resumeItemListStart
-        \resumeItem{Built \href{https://getmiora.com}{Miora}, an AI health coach members text over iMessage, with a native iOS app (SwiftUI, HealthKit, Live Activities, widgets) and a TypeScript/Firebase backend}
-        \resumeItem{Designed the agent harness: an orchestrator with sub-agents and tools for wearable data, browser automation and purchases; shared prompt caching raised cache hits from 0\% to 82\%}
-        \resumeItem{Shipped multimodal features: nutrition from meal photos, image generation, progress photos, and analysis of health data and files in a code sandbox}
-        \resumeItem{Built evaluation pipelines with LLM judges and replayed conversations to compare models (GPT, Claude) before switching providers}
+        \resumeItem{Built \href{https://getmiora.com}{Miora}, a proactive AI health agent over iMessage, WhatsApp and iOS: 2,400+ accounts, 300k+ messages}
+        \resumeItem{Agent harness built from scratch: main agent delegates long tasks to background sub-agents, chat never blocks}
+        \resumeItem{35 eval suites with LLM judges and replayed conversations gate every model and prompt change (GPT vs. Claude)}
       \resumeItemListEnd
 
   \resumeSubheading
       {Stanford Mussallem Center for Biodesign}{September 2024 -- July 2025}
       {Software Engineer (Full-Time)}{Stanford, USA / Remote}
       \resumeItemListStart
-        \resumeItem{Full stack and iOS development for the \href{https://github.com/StanfordSpezi/Spezi}{StanfordSpezi} open-source framework using Typescript, Swift and FHIR} 
-        \resumeItem{Lead custom development of iOS health app for our partner Johnson \& Johnson using SwiftUI and ResearchKit}
+        \resumeItem{Built a \href{https://github.com/SchmiedmayerLab/ENGAGE-HF-AI-Voice}{phone voice agent} for the ENGAGE-HF heart-failure study: Twilio, OpenAI Realtime API, FHIR}
+        \resumeItem{Full stack and iOS for \href{https://github.com/StanfordSpezi/Spezi}{StanfordSpezi}; led a SwiftUI/ResearchKit health app for Johnson \& Johnson}
       \resumeItemListEnd
 
   \resumeSubheading
@@ -221,7 +220,7 @@
       {Logistics Software System Configuration (Internship)}{Grünheide, Germany}
       \resumeItemListStart
         \resumeItem{Initial configuration of the material flow software system for intralogistics at the Tesla Giga Berlin factory}
-        \resumeItem{Requirements engineering and architectural conception based on exchange with material flow planners}
+        % \resumeItem{Requirements engineering and architectural conception based on exchange with material flow planners}
         % \resumeItem{Close exchange with software engineers of US-team and technical support for logistics workers on site}
       \resumeItemListEnd
 
@@ -229,18 +228,15 @@
 
 
 %-----------PROJECTS-----------
-\section{Side Projects}
+\section{Side Projects \& Awards}
     \resumeSubHeadingListStart
     \resumeProjectHeading
-      {\textbf{Ambient} $|$ \href{https://ambientartifacts.si}{ambientartifacts.si} $|$ \emph{Swift 6, SwiftUI, Foundation Models, Core ML, Speech}}{2026 -- Present}
+      {\textbf{Ambient} $|$ \href{https://ambientartifacts.si}{ambientartifacts.si} $|$ \emph{Agent loops, MCP, SwiftUI, Foundation Models}}{2026 -- Present}
       \resumeItemListStart
-        \resumeItem{A company brain for teams: records conversations, keeps the team's knowledge in a wiki and runs AI agents from it. In use at 5 teams and companies; in talks with a global measurement-technology company about a rollout in one of its divisions}
-        \resumeItem{Native iPhone and Mac apps from one SwiftUI codebase (iOS/macOS 26); transcription, speaker recognition and note writing run on the device, on Apple silicon}
-        \resumeItem{Meeting notes written with Apple's Foundation Models framework (\texttt{@Generable} structured output), on Private Cloud Compute for long meetings and on the device otherwise}
-        \resumeItem{Local speech pipeline: SpeechAnalyzer for the live transcript; Core ML models on the Neural Engine (Whisper large-v3 turbo via WhisperKit, Parakeet) for the final pass and speaker diarization; a benchmark harness comparing speech engines against hand-checked transcripts}
-        \resumeItem{System integration: Core Audio process taps for call audio on the Mac, Live Activities, WidgetKit, App Intents (Shortcuts, Action button), Core Spotlight, EventKit, Sign in with Apple}
+        \resumeItem{Grew out of the AI software factory I built for Miora: overnight agent loops that read traces, find bugs, open PRs}
+        \resumeItem{Now a company brain used by 5 teams; iPhone and Mac apps with on-device transcription and Foundation Models}
       \resumeItemListEnd
-    \resumeSubHeadingListEnd
+    % \resumeSubHeadingListEnd
 
 %-----------OLD PROJECTS-----------
 % \section{Projects}
@@ -282,14 +278,14 @@
     % \resumeSubHeadingListEnd
 
 %-----------VOLUNTEERING-----------
-\section{Awards \& Extracurricular Experience}
-\resumeSubHeadingListStart
+% \section{Awards \& Extracurricular Experience}
+% \resumeSubHeadingListStart
   
   \resumeProjectHeading
     {\textbf{hackaTUM 2022, 2023 \& 2024 Winner} }{November 2022, 2023, 2024}
     \resumeItemListStart
-      \resumeItem{Overall winner of \href{https://devpost.com/software/sixtcharge}{hackaTUM 2022} \& \href{https://devpost.com/software/hackatum-23-munich}{2023}, one of EU's biggest hackathons, out of 220 teams (800+ participants)}
-      \resumeItem{1$^{st}$ place in the 'City of Munich' 2023 \& 2024 challenge and 2$^{nd}$ place in the 'Sixt' 2022 challenge}
+      \resumeItem{Overall winner of \href{https://devpost.com/software/sixtcharge}{hackaTUM 2022} \& \href{https://devpost.com/software/hackatum-23-munich}{2023} (800+ participants); 1$^{st}$ in 'City of Munich' track 2023 \& 2024}
+      % \resumeItem{1$^{st}$ place in the 'City of Munich' 2023 \& 2024 challenge and 2$^{nd}$ place in the 'Sixt' 2022 challenge}
     \resumeItemListEnd
 
 %     \resumeProjectHeading
@@ -298,13 +294,13 @@
 %       \resumeItem{Mentor for incoming exchange students to guide them during their time in Munich and at TUM}
 %     \resumeItemListEnd
 
-    \resumeProjectHeading
-      {\textbf{Ferienakademie 2022 -- ”Decentralized Decision Making"} }{September 2022}
-      \resumeItemListStart
-        \resumeItem{\href{https://ase.in.tum.de/lehrstuhl_1/projects/1193-ferienakademie-2022}{Research summer school} in cooperation with Siemens for selected students aimed at exploring innovative ideas}
-        \resumeItem{Development of a self-organized robot delivery system with focus on decentralized decision making using MQTT}
-        % \resumeItem{Built an iOS app that visualizes the robots' status/location in realtime using a message-ortiented architecture}
-      \resumeItemListEnd
+%    \resumeProjectHeading
+%      {\textbf{Ferienakademie 2022 -- ”Decentralized Decision Making"} }{September 2022}
+%      \resumeItemListStart
+%        \resumeItem{\href{https://ase.in.tum.de/lehrstuhl_1/projects/1193-ferienakademie-2022}{Research summer school} in cooperation with Siemens for selected students aimed at exploring innovative ideas}
+%        \resumeItem{Development of a self-organized robot delivery system with focus on decentralized decision making using MQTT}
+%        % \resumeItem{Built an iOS app that visualizes the robots' status/location in realtime using a message-ortiented architecture}
+%      \resumeItemListEnd
 
 \resumeSubHeadingListEnd
 
@@ -312,11 +308,11 @@
 \section{Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages}{: German, English (C1), Chinese (HSK1)} \\
-     \textbf{Programming Languages}{: Swift, TypeScript, Elixir} \\
-     \textbf{Apple Frameworks}{: SwiftUI, Foundation Models, Core ML, Speech, Core Audio, HealthKit, ResearchKit, ActivityKit, WidgetKit, App Intents} \\
-     \textbf{AI \& ML}{: LLM agents and tool use, evaluation with LLM judges, on-device inference, MCP} \\
-     \textbf{Frameworks \& Tools}{: React, Phoenix, PostgreSQL, Firebase, Docker, Git} \\
+     \textbf{Agents}{: own harness built from scratch (orchestrator, sub-agents, tools, memory), MCP, computer use, RAG} \\
+     \textbf{LLM Ops}{: Claude \& OpenAI APIs, LLM-judge evals, conversation replay, Langfuse, OpenTelemetry, PostHog} \\
+     \textbf{On-Device AI}{: Foundation Models, Core ML, WhisperKit, SpeechAnalyzer, Core Audio, SwiftUI, HealthKit} \\
+     \textbf{Stack}{: TypeScript, Swift, Firebase/GCP, Convex, Linq (iMessage API), Stripe, RevenueCat, Terra, React, Docker} \\
+     \textbf{Languages}{: German (native), English (C1), Chinese (HSK1)} \\
     %  \textbf{Tools}{: Git, Docker, Firebase, Xcode, VS Code, Bamboo, Testflight} \\
     %  \textbf{Interests}{: Running, Hiking, Skiing, Sailing, Software Engineering and Architecture, Machine Learning, iOS and UI}
     }}
